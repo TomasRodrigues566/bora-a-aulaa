@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="pt-PT" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Bora à Aula</title>
+<meta name="claude:search" content="App pessoal de horário escolar e calendário. Edita aulas e atividades, marca presença durante a hora da aula, vê o histórico em árvore e as estatísticas por disciplina. Tem modo claro e escuro, férias e feriados.">
+<link rel="stylesheet" href="style.css">
+<link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#14141b">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Bora à Aula">
+<link rel="icon" type="image/svg+xml" href="icon.svg">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+</head>
+<body>
+<header class="top">
+  <div class="brand"><div class="logo">HP</div><div><b>Bora à Aula</b><small>Turma 1 · 10º DS 26/29 · 2026/27</small></div></div>
+  <div class="acts"><button class="ghost icon-btn" data-act="squish" aria-label="Modo compacto" id="squishBtn" aria-pressed="false"></button><button class="ghost icon-btn" data-act="theme" aria-label="Alternar tema" id="themeBtn"></button><button class="ghost icon-btn" data-act="set" aria-label="Definições"></button></div>
+</header>
+<nav class="tabs">
+  <button class="tab on" data-act="go" data-v="hoje"><span class="ti" data-i="home"></span>Hoje</button>
+  <button class="tab" data-act="go" data-v="semana"><span class="ti" data-i="grid"></span>Semana</button>
+  <button class="tab" data-act="go" data-v="mes"><span class="ti" data-i="calendar"></span>Mês</button>
+  <button class="tab" data-act="go" data-v="hist"><span class="ti" data-i="tree"></span>Histórico</button>
+  <button class="tab" data-act="go" data-v="perfil"><span class="ti" data-i="trophy"></span>Perfil</button>
+</nav>
+<div id="banner"></div>
+<main>
+  <section class="view" id="v-hoje"><p class="mut">A preparar…</p></section>
+  <section class="view hidden" id="v-semana"></section>
+  <section class="view hidden" id="v-mes"></section>
+  <section class="view hidden" id="v-hist"></section>
+  <section class="view hidden" id="v-perfil"></section>
+</main>
+<button class="fab" data-act="add" aria-label="Novo" id="fabBtn"></button>
+<div id="modal" class="modal hidden"><div class="sheet" id="sheet"></div></div>
+<div id="toast"></div>
+<script src="icons.js"></script>
+<script src="core.js"></script>
+<script src="logic.js"></script>
+<script src="views.js"></script>
+<script src="game.js"></script>
+<script src="perfil.js"></script>
+<script src="guide.js"></script>
+<script src="ui.js"></script>
+<script>
+if ('serviceWorker' in navigator && (location.protocol === 'https:' || location.hostname === 'localhost')) {
+  navigator.serviceWorker.register('sw.js').catch(() => {});
+}
+</script>
+</body>
+</html>

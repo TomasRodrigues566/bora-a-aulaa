@@ -1,0 +1,17 @@
+{
+  "name": "Bora à Aula",
+  "short_name": "Bora à Aula",
+  "description": "Horário, presenças, XP e histórico da turma 10º DS 26/29.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#14141b",
+  "theme_color": "#14141b",
+  "lang": "pt-PT",
+  "icons": [
+    {"src": "icon-192.png", "sizes": "192x192", "type": "image/png"},
+    {"src": "icon-512.png", "sizes": "512x512", "type": "image/png"},
+    {"src": "icon.svg", "sizes": "any", "type": "image/svg+xml"}
+  ]
+}
